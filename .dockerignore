@@ -1,0 +1,6 @@
+.git
+.github
+.angular
+node_modules
+build
+dist
